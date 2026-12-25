@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Сервіс Обліку Студентів</title>
+
+    <meta name="description"
+          content="Система Обліку Студентів Навчального Закладу">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="cssain.css">
+
+</head>
+
+<body>
+
+<!-- Start Container -->
+<div class="container">
+
+    <!-- Start Header -->
+    <div class="row align-items-center mb-4" id="header">
+        <!-- Logo -->
+        <div class="col-12 col-md-8">
+            <h1>Сервіс Обліку Студентів</h1>
+        </div>
+
+        <!-- Groups Selector -->
+        <div class="col-12 col-md-4" id="group-selector">
+
+            <label for="group-select" class="form-label">
+                <strong>Group:</strong>
+            </label>
+
+            <select class="form-select w-100" id="group-select">
+                <option value="">Усі студенти</option>
+                <option value="254">МтМ - 21</option>
+                <option value="2123">МтМ - 22</option>
+            </select>
+
+        </div>
+    </div>
+    <!-- End Header -->
+
+    <!-- Start SubHeader -->
+    <div class="row mb-4" id="sub-header">
+        <div class="col-12">
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">
+                        Студенти
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Відвідування
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        Групи
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- End SubHeader -->
+
+
+    <!-- Start Main Page Content -->
+    <div class="row mb-5" id="content-columns">
+
+        <div class="col-12" id="content-column">
+
+            <!-- Status Message -->
+            <div class="alert alert-warning mt-3" role="alert">
+                Зміни скасовано.
+            </div>
+
+            <!-- Page Title -->
+            <h2 class="mb-3">База Студентів</h2>
+
+            <!-- Add Student Button -->
+            <a class="btn btn-primary mb-3" href="#">
+                Додати Студента
+            </a>
+
+            <!-- Students Table -->
+            <div id="students-table">
+
+                <table class="table table-hover table-striped">
+
+                    <thead>
+                    <tr>
+                        <th scope="col">№</th>
+                        <th scope="col">Фото</th>
+                        <th scope="col">Прізвище</th>
+                        <th scope="col">Імʼя</th>
+                        <th scope="col">№ Білету</th>
+                        <th scope="col">Дії</th>
+                    </tr>
+                    </thead>
+
+                    <tbody>
+                    <tr>
+                        <td>1</td>
+
+                        <td>
+                            <img src="imgtudent_1.jpg"
+                                 alt="Student photo"
+                                 width="30"
+                                 height="30"
+                                 class="rounded">
+                        </td>
+
+                        <td>
+                            <a title="Редагувати" href="#">
+                                Франко
+                            </a>
+                        </td>
+
+                        <td>
+                            <a title="Редагувати" href="#">
+                                Іван
+                            </a>
+                        </td>
+
+                        <td>2123</td>
+
+                        <td>
+                            <div class="dropdown">
+
+                                <button class="btn btn-secondary dropdown-toggle"
+                                        type="button"
+                                        data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                    Дія
+                                </button>
+
+                                <ul class="dropdown-menu">
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Відвідування
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Редагувати
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Видалити
+                                        </a>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+
+                        <td>
+                            <img src="imgtudent_2.jpg"
+                                 alt="Student photo"
+                                 width="30"
+                                 height="30"
+                                 class="rounded">
+                        </td>
+
+                        <td>
+                            <a title="Редагувати" href="#">
+                                Шевченко
+                            </a>
+                        </td>
+
+                        <td>
+                            <a title="Редагувати" href="#">
+                                Тарас
+                            </a>
+                        </td>
+
+                        <td>2124</td>
+
+                        <td>
+                            <div class="dropdown">
+
+                                <button class="btn btn-secondary dropdown-toggle"
+                                        type="button"
+                                        data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                    Дія
+                                </button>
+
+                                <ul class="dropdown-menu">
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Відвідування
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Редагувати
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            Видалити
+                                        </a>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+                        </td>
+                    </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- End Main Page Content -->
+
+
+    <!-- Start Pagination -->
+    <nav aria-label="Pagination">
+
+        <ul class="pagination">
+
+            <li class="page-item">
+                <a class="page-link" href="#" aria-label="Попередня">
+                    &laquo;
+                </a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#">1</a>
+            </li>
+
+            <li class="page-item active" aria-current="page">
+                <a class="page-link" href="#">2</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#">3</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#">4</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#">5</a>
+            </li>
+
+            <li class="page-item">
+                <a class="page-link" href="#" aria-label="Наступна">
+                    &raquo;
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+    <!-- End Pagination -->
+
+
+    <!-- Start Footer -->
+    <div class="row mt-5 pt-3 border-top" id="footer">
+
+        <div class="col-12 text-center">
+            &copy; 2026 Сервіс Обліку Студентів
+        </div>
+
+    </div>
+    <!-- End Footer -->
+
+</div>
+<!-- End Container -->
+<!-- jQuery -->
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
