@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Сервіс Обліку Студентів</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+<!-- Start Container -->
+<div class="container">
+
+    <!-- Start Main Page Content -->
+    <div class="row mb-5 justify-content-center" id="content-columns">
+
+        <div class="col-12 col-md-8 col-lg-7 col-xl-6">
+
+            <!-- Page Title -->
+            <h2 class="mb-4 text-center">Форма Редагування Студента</h2>
+
+            <!-- Student Form -->
+            <div id="students-form">
+
+                <form action="#" method="post" enctype="multipart/form-data">
+
+                    <div class="mb-3">
+                        <label for="first_name" class="form-label">Імʼя:*</label>
+                        <input type="text" class="form-control" id="first_name" name="first_name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="middle_name" class="form-label">По-батькові:</label>
+                        <input type="text" class="form-control" id="middle_name" name="middle_name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="last_name" class="form-label">Прізвище:*</label>
+                        <input type="text" class="form-control" id="last_name" name="last_name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="ticket_number" class="form-label">№ Білету:*</label>
+                        <input type="text" class="form-control" id="ticket_number" name="ticket_number" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="date_of_birth" class="form-label">Дата народження:</label>
+                        <input type="date" class="form-control" id="date_of_birth" name="date_of_birth">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="photo" class="form-label">Фото:</label>
+                        <input class="form-control" type="file" id="photo" name="photo" accept="image/*">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="group" class="form-label">Група:*</label>
+
+                        <select class="form-select" id="group" name="group" required>
+                            <option value="">Оберіть групу</option>
+                            <option value="254">МтМ - 21</option>
+                            <option value="2123">МтМ - 22</option>
+                            <option value="2124">МтМ - 23</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="comment" class="form-label">Додаткові нотатки:</label>
+                        <textarea class="form-control" rows="5" id="comment" name="comments"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <button type="submit" class="btn btn-primary">
+                            Зберегти
+                        </button>
+
+                        <button type="button" class="btn btn-secondary">
+                            Скасувати
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+            <!-- End Student Form -->
+
+        </div>
+    </div>
+    <!-- End Main Page Content -->
+
+</div>
+<!-- End Container -->
+
+<!-- jQuery -->
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
