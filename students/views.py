@@ -4,7 +4,29 @@ from django.http import HttpResponse
 
 # View for Students
 def students_list(request):
-    return render(request, 'students/students_list.html')
+    students = ({
+                    'id': 1,
+                    'first_name': 'Тарас',
+                    'last_name': 'Шевченко',
+                    'ticket': 235,
+                    'image': 'img/student_1.jpg'
+                }, {
+                    'id': 2,
+                    'first_name': 'Іван',
+                    'last_name': 'Франко',
+                    'ticket': 236,
+                    'image': 'img/student_2.jpg'
+                },
+                {
+                    'id': 3,
+                    'first_name': 'Леся',
+                    'last_name': 'Українка',
+                    'ticket': 237,
+                    'image': 'img/student_3.jpg'
+                }
+    )
+
+    return render(request, 'students/students_list.html', {'students': students})
 
 
 def students_add(request):
@@ -21,7 +43,19 @@ def students_delete(request, sid):
 
 # View for Groups
 def groups_list(request):
-    return HttpResponse('<h1>Groups Listing</h1>')
+    groups = (
+        {
+            'id': 1,
+            'name': 'МтМ - 21',
+            'leader': {'id': 1, 'name': 'Шевченко Тарас'},
+        },
+        {
+            'id': 2,
+            'name': 'МтМ - 22',
+            'leader': {'id': 2, 'name': 'Франко Іван'}
+        },
+    )
+    return render(request, 'groups/groups_list.html', {'groups': groups})
 
 
 def groups_add(request):
@@ -34,3 +68,6 @@ def groups_edit(request, gid):
 
 def groups_delete(request, gid):
     return HttpResponse('<h1>Delete Group %s</h1>' % gid)
+
+def journal(request):
+    return HttpResponse('<h1>Journal Form</h1>')

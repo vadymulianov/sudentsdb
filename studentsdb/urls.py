@@ -32,5 +32,7 @@ urlpatterns = [
     path('groups/<int:gid>/edit/', views.groups_edit, name='groups_edit'),
     path('groups/<int:gid>/delete/', views.groups_delete, name='groups_delete'),
 
+    # Journal
+    path('journal/', views.journal, name='journal'),
     path('admin/', admin.site.urls),
 ]
