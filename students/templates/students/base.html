@@ -16,7 +16,7 @@
           rel="stylesheet"
           integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
           crossorigin="anonymous">
-    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    <link rel="stylesheet" href="{{ PORTAL_URL }}{% static 'css/main.css' %}">
 
     {% block extra_css %}{% endblock extra_css %}
 
@@ -56,19 +56,19 @@
         <div class="col-12">
             <ul class="nav nav-tabs">
                 <li class="nav-item">
-                    <a class="nav-link active" href="{% url 'home' %}">
+                    <a class="nav-link {% if request.path == '/' %}active{% endif %}" href="{% url 'home' %}">
                         Студенти
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="/journal">
+                    <a class="nav-link {% if '/journal' in request.path %}active{% endif %}" href="/journal">
                         Відвідування
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="{% url 'groups' %}">
+                    <a class="nav-link {% if '/groups' in request.path %}active{% endif %}" href="{% url 'groups' %}">
                         Групи
                     </a>
                 </li>
