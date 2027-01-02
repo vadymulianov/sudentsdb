@@ -16,7 +16,7 @@
           rel="stylesheet"
           integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
           crossorigin="anonymous">
-    <link rel="stylesheet" href="{{ PORTAL_URL }}{% static 'css/main.css' %}">
+    <link rel="stylesheet" href="{{ host }}{% static 'css/main.css' %}">
 
     {% block extra_css %}{% endblock extra_css %}
 
@@ -55,20 +55,23 @@
     <div class="row mb-4" id="sub-header">
         <div class="col-12">
             <ul class="nav nav-tabs">
+                {% url 'home' as home_url %}
                 <li class="nav-item">
-                    <a class="nav-link {% if request.path == '/' %}active{% endif %}" href="{% url 'home' %}">
+                    <a class="nav-link {% if request.path == home_url %}active{% endif %}" href="{{ home_url }}">
                         Студенти
                     </a>
                 </li>
 
+                {% url 'journal' as journal_url %}
                 <li class="nav-item">
-                    <a class="nav-link {% if '/journal' in request.path %}active{% endif %}" href="/journal">
+                    <a class="nav-link {% if request.path == journal_url %}active{% endif %}" href="{{ journal_url }}">
                         Відвідування
                     </a>
                 </li>
 
+                {% url 'groups' as groups_url %}
                 <li class="nav-item">
-                    <a class="nav-link {% if '/groups' in request.path %}active{% endif %}" href="{% url 'groups' %}">
+                    <a class="nav-link {% if request.path == groups_url %}active{% endif %}" href="{{ groups_url }}">
                         Групи
                     </a>
                 </li>

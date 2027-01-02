@@ -1,5 +1,5 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 
 def journal(request):
-    return HttpResponse('<h1>Journal Form</h1>')
+    return render(request, 'journal/journal.html', {})
